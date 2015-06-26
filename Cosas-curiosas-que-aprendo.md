@@ -26,4 +26,4 @@ POR ESO HAY UN PROYECTO DE IMENSO QUE TRATA ESTA INSTRUCCION.
 Hay una web que nos informa de todos los datos que envia cliente web.
 http://ifconfig.me/
 
-En conclusión, hay navegadores que son mucho más seguros que otros,lo que tomán la mínima información posible de nosotros y otros que obtienen infomación que realmente no le es necesaria y incluso mucho más intrusivo en nuestra privacidad.
+En conclusión, hay navegadores que son mucho más seguros que otros,lo que tomán la mínima información posible de nosotros y otros que obtienen infomación que realmente no le es necesaria y incluso mucho **más intrusivo** con nuestra privacidad y seguridad.
