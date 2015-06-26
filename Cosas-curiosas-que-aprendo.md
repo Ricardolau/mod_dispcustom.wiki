@@ -4,7 +4,8 @@ La información de la petición actual que recibe el servidor, que proporciona e
 Me doy cuenta que el cliente web ( que genera la peticion) es decir nuestro navegador ,proporciona unos datos, pero según el navegador proporciona más omenos informacion de nuestro sistema y dispositivo.
 
 Realice varias pruebas, como:
-DISPOSITIVO: TABLE SONY
+
+**DISPOSITIVO: TABLE SONY**
   -Navegador FIREFOX de table sony, no muestra version de android
   -Navegador defecto android, nos proporciona la version de android
 
