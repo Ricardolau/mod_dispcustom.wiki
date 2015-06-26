@@ -1,13 +1,14 @@
 
-# Pendiente por realizar
+# PENDIENTE
 
-- Comprobar si funciona y reconoce IPHONE y MAC
-- Faltaría hacer los filtros según los parametros que marcarón
-- Pienso que debemos crear un parametro donde el usuario en el modulo pueda seccionar si quiere mostrar o no en los seleccionado.
-Ya que puede surgir la necesidad que el modulo se utilice para mostrar o para no mostrar.. 
-Ejemplo:
-- Marco navegador IE y no quiero mostrarlos, ya que ese modulo da problemas con ese navegador
-- Marco Android y quiero mostralo solo en android ya que es el link descarga de una app de android
+- Faltarías solucionar cuando mostrar y cuando no , ya que falla.
 
 
-# Diario de trabajo
+
+# Diario:
+26/06/2015 Ricardo
+Tiempo estimado 2 hora
+- Creo parametro de excluir o no, añado helper para cree coincideSO y coincideNav
+- Cambio constante en languages
+- Modifico texto leeme.txt y comentarios en el código para entender el objetivo y funcionamiento del modulo.
+-- Comprobar si funciona y reconoce IPHONE y MAC
