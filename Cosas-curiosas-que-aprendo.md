@@ -1,7 +1,7 @@
-$_SERVER['HTTP_USER_AGENT']
-La información de la petición actual al servidor, que proporciona el sistema operativo, su version y el navegador.
+# $_SERVER['HTTP_USER_AGENT']
+La información de la petición actual que recibe el servidor, que proporciona el navegador de nuestro sistema operativo y dispositivo.
 
-Me doy cuenta que el cliente ( que genera la peticion) es un navegador u otro, puede que nos proporciones mas o menos datos del sistema.
+Me doy cuenta que el cliente web ( que genera la peticion) es decir nuestro navegador ,proporciona unos datos, pero según el navegador proporciona más omenos informacion de nuestro sistema y dispositivo.
 
 Realice varias pruebas, como:
 DISPOSITIVO: TABLE SONY
