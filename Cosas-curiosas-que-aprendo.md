@@ -1,0 +1,24 @@
+$_SERVER['HTTP_USER_AGENT']
+La información de la petición actual al servidor, que proporciona el sistema operativo, su version y el navegador.
+
+Me doy cuenta que el cliente ( que genera la peticion) es un navegador u otro, puede que nos proporciones mas o menos datos del sistema.
+
+Realice varias pruebas, como:
+DISPOSITIVO: TABLE SONY
+  -Navegador FIREFOX de table sony, no muestra version de android
+  -Navegador defecto android, nos proporciona la version de android
+
+DISPODITIVO: WINDOWS 8
+- Explorer: No muestra nombre navegador, muestra sistema operativo y …
+- Chorme: Muestra sistema operativo,  version y nombre de Navegador con su version.
+
+DISPOSITIVO IPHONE:
+- Navegador SAFARI muestra sistema operativo , con version, navegador y version.
+
+DISPOSITIVO MOVIL BQ
+- Navegador CHROME muestra sistemas operativo, nombre de movil , sistema operativo y version...
+
+
+
+POR ESO HAY UN PROYECTO DE IMENSO QUE TRATA ESTA INSTRUCCION.
+ https://github.com/browscap/browscap-php
