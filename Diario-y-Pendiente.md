@@ -14,6 +14,7 @@ Tiempo estimado 1 hora
 - Modifico texto de language ya [SI] es precisamente lo contrario a lo que indicabamos.
 - Realizo pruebas.
 - Añado en tmpl/default el mostrar el contenido del articulo.
+
 26/06/2015 Ricardo
 Tiempo estimado 2 hora
 - Creo parametro de excluir o no, añado helper para cree coincideSO y coincideNav
